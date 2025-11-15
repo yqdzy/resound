@@ -1,0 +1,1255 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body,
+#main {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+html {
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+body::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Edge */
+}
+
+:root {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: inherit
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure {
+    margin: 0
+}
+
+body,
+input,
+textarea,
+select,
+button {
+    font-size: 12px;
+    font-family: sans-serif
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+header {
+    width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.6em;
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav a {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    text-decoration: none;
+    color: #000000;
+    text-decoration: none;
+}
+
+.header-btn {
+    border-radius: 100px;
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 1;
+    border-radius: 40px;
+    will-change: auto;
+    border: 1px solid #000;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4em;
+    text-transform: uppercase;
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    width: 165px;
+    height: 40px;
+    justify-content: center;
+}
+
+.header-btn svg {
+    user-select: none;
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+    fill: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    flex: none;
+    height: 20px;
+    position: relative;
+    width: 20px;
+}
+
+/* .header-btn svg:hover {
+    color: rgb(255, 255, 255);
+    fill: rgb(255, 255, 255);
+} */
+
+.header-btn:hover svg {
+    color: #fff;
+    background-color: #000;
+    transition: 0s;
+    fill: rgb(255, 255, 255);
+}
+
+.header-btn:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.banner {
+    margin-top: 100px;
+    height: 1100px;
+    overflow: hidden;
+}
+
+.banner-title {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.subtitle {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align: center;
+    opacity: 0;
+}
+
+.bt-zagalovok {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1em;
+    text-align: center;
+    opacity: 0;
+}
+
+.banner-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    line-height: 1.6em;
+    text-align: center;
+    font-size: 20px;
+    opacity: 0;
+    width: 720px;
+}
+
+.banner-btn {
+    border-radius: 100px;
+    background-color: rgba(0, 0, 0, 0);
+    opacity: 1;
+    border-radius: 40px;
+    will-change: auto;
+    border: 1px solid #000;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4em;
+    text-transform: uppercase;
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 20px 30px;
+    opacity: 0;
+}
+
+.banner-btn svg {
+    user-select: none;
+    width: 100%;
+    height: 100%;
+    display: inline-block;
+    fill: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    flex: none;
+    height: 20px;
+    position: relative;
+    width: 20px;
+}
+
+.banner-btn svg:hover {
+    color: rgb(255, 255, 255);
+    fill: rgb(255, 255, 255);
+}
+
+.banner-btn:hover {
+    color: #fff;
+    background-color: #000;
+    transition: 0.5s;
+}
+
+.banner-bg {
+    background: linear-gradient(rgb(252, 221, 66) 27.027%, rgb(255, 0, 119) 50%, rgb(158, 0, 161) 100%);
+    filter: blur(100px);
+    transform: rotate(-7deg);
+    opacity: 1;
+    bottom: 363px;
+    flex: none;
+    height: 288px;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    z-index: 0;
+    top: 650px;
+}
+
+.banner-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-position: center center;
+    object-fit: cover;
+    width: 708px;
+    height: 708px;
+    z-index: 10;
+
+    align-content: center;
+    align-items: center;
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 40px;
+    height: min-content;
+    justify-content: center;
+    max-width: 1200px;
+    overflow: visible;
+    padding: 0;
+    position: relative;
+    will-change: transform;
+    opacity: 0;
+    transform: rotate(-8deg);
+}
+
+
+.banner-opacity {
+    background: linear-gradient(rgba(255, 255, 255, 0) 0%, rgb(255, 255, 255) 100%);
+    opacity: 1;
+    bottom: 0;
+    height: 361px;
+    width: 100%;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    z-index: 11;
+    top: 900px;
+}
+
+.block-2 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 100px;
+    padding-top: 200px;
+}
+
+.b2-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1200px;
+}
+
+.b2-btext {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1em;
+    text-align-last: left;
+    width: 720px;
+}
+
+.b2-btext span {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0em;
+}
+
+.b2-ltext {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -0.05em;
+    line-height: 1.4em;
+    text-align-last: left;
+    width: 380px;
+}
+
+.b2-miniBlocks {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.mb-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 370px;
+}
+
+.mbb-h6 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1em;
+    text-align-last: left;
+}
+
+.mbb-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    line-height: 1.6em;
+    text-align-last: left;
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+.block-3 {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    align-content: flex-end;
+    align-items: flex-end;
+    display: flex;
+    flex: none;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 20px;
+    height: 900px;
+    justify-content: center;
+    overflow: visible;
+    padding: 100px 40px;
+    position: relative;
+    width: 100%;
+    margin-top: 300px;
+}
+
+.b3-cont {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 2;
+    width: 100%;
+}
+
+.b3c-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.b3cl-subtitle {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+    color: var(--extracted-r6o4lv, rgb(255, 255, 255));
+}
+
+.b3cl-h2 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+    color: var(--extracted-1of0zx5, rgb(255, 255, 255));
+    width: 540px;
+}
+
+.b3c-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: end;
+    margin-top: 40px;
+}
+
+.b3cr-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    line-height: 1.6em;
+    text-align-last: left;
+    font-size: 16px;
+    color: var(--extracted-r6o4lv, rgb(255, 255, 255));
+    width: 380px;
+}
+
+.b3cr-btn {
+    width: 200px;
+    height: 60px;
+    border-radius: 100px;
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4em;
+    text-transform: uppercase;
+    color: var(--extracted-r6o4lv, rgb(255, 255, 255));
+}
+
+.b3cr-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.perehodB2B3 {
+    background: linear-gradient(270deg, rgb(252, 221, 66) 27.027%, rgb(255, 0, 119) 50%, rgb(158, 0, 161) 100%);
+    filter: blur(100px);
+    opacity: 1;
+    height: 140px;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    top: -70px;
+    z-index: 3;
+}
+
+.perehodB3B4 {
+    background: linear-gradient(270deg, rgb(252, 221, 66) 27.027%, rgb(255, 0, 119) 50%, rgb(158, 0, 161) 100%);
+    filter: blur(100px);
+    opacity: 1;
+    bottom: -70px;
+    flex: none;
+    height: 140px;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    z-index: 3;
+}
+
+.b3-background {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-position: center center;
+    object-fit: cover;
+}
+
+.block-4 {
+    margin-top: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.b4-title {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.b4-h2 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1em;
+    text-align-last: left;
+}
+
+.b4-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    line-height: 1.6em;
+    text-align-last: left;
+    opacity: 0.5;
+    font-size: 16px;
+}
+
+.b4-blocks {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+}
+
+.b4b-block {
+    background-color: rgb(247, 247, 247);
+    border-radius: 10px;
+    will-change: transform;
+    opacity: 1;
+    transform: none;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 292.5px;
+}
+
+.b4b-block img {
+    height: 30px;
+}
+
+.block-5 {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.b5-title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.b5t-subtitle {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+}
+
+.b5t-bot {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.b5tb-h2 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+    width: 720px;
+}
+
+.b5tb-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    line-height: 1.6em;
+    text-align-last: left;
+    font-size: 16px;
+    width: 380px;
+    opacity: 0.5;
+}
+
+.b5-Boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.b5ll-bigBox {
+    width: 794px;
+    height: 400px;
+    border-radius: 30px;
+    will-change: transform;
+    opacity: 1;
+    transform: none;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.b5llb-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+}
+
+.b5llb-h3 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+    color: #fff;
+}
+
+.b5llb-p {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    text-align-last: left;
+    color: #fff;
+    width: 293px;
+}
+
+#b5-bigBox1 {
+    background: linear-gradient(300deg, rgb(87, 0, 128) 0%, rgb(242, 0, 109) 39.93%, rgb(251, 221, 65) 100%);
+}
+
+#b5-bigBox2 {
+    background: linear-gradient(119deg, rgb(87, 0, 128) 0%, rgb(242, 0, 109) 100%);
+}
+
+.b5ll-littleBox {
+    background-color: rgb(247, 247, 247);
+    border-radius: 30px;
+    will-change: transform;
+    opacity: 1;
+    transform: none;
+    width: 386px;
+    height: 400px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+#hand {
+    width: 600px;
+    height: 600px;
+    position: absolute;
+    right: -130px;
+    bottom: -110px;
+}
+
+#lady {
+    width: 450px;
+    height: 450px;
+    position: absolute;
+    right: -50px;
+    bottom: 0;
+}
+
+.b5lll-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    background-color: rgb(30, 32, 36);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.b5lll-img img {
+    width: 210px;
+    border-radius: 10px;
+}
+
+.b5lll-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.b5lllt-h4 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+}
+
+.b5lllt-p {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    text-align-last: left;
+    opacity: 0.5;
+}
+
+.b5lll-img2 {
+    height: 220px;
+    width: 320px;
+    position: relative;
+    background-color: rgb(30, 32, 36);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.b5lll-img2 img {
+    position: absolute;
+    width: 280px;
+    height: 180px;
+    border-radius: 12px;
+}
+
+
+.block-6 {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 200px;
+}
+
+.b6-title {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.b6t-subtitle {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+}
+
+.b6t-bot {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.b6tb-h2 {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+    width: 720px;
+}
+
+.b6tb-p {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    line-height: 1.6em;
+    text-align-last: left;
+    font-size: 16px;
+    width: 380px;
+    opacity: 0.5;
+}
+
+.b6-content {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.b6c-menu {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.b6cm-stroke {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-left: 1px solid rgb(231, 232, 233);
+}
+
+.b6cm-stroke.active {
+    padding: 40px;
+    border-left: 5px solid rgb(242, 1, 108);
+}
+
+.number {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+    color: rgb(196, 196, 196);
+}
+
+.number.active {
+    color: rgb(242, 1, 108);
+}
+
+.name {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+}
+
+.secret-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    text-align-last: left;
+    display: none;
+    opacity: 0.5;
+    width: 400px;
+}
+
+.secret-text.active {
+    display: block;
+}
+
+.b6c-image {
+    width: 590px;
+    height: 600px;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+.b6c-image img {
+    border-radius: 30px;
+}
+
+.block-8 {
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.b8-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.b8t-title {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    line-height: 1em;
+    text-align-last: left;
+    width: 720px;
+}
+
+.b8t-title span {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.b8t-text {
+    width: 380px;
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -0.05em;
+    line-height: 1.4em;
+    text-align-last: left;
+}
+
+.b8-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.b8c-image img {
+    width: 550px;
+    height: 623px;
+    border-radius: 30px;
+}
+
+.b8c-blocks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    width: 550px;
+}
+
+.b8cb-block {
+    width: 225px;
+    height: 141px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.b8cbb-number {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+    color: rgb(242, 1, 108);
+}
+
+.b8cbb-name {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+    text-align-last: left;
+}
+
+.b8cbb-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    text-align-last: left;
+    opacity: 0.5;
+}
+
+.block-9 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    margin-top: 200px;
+    position: relative;
+}
+
+.b9-title {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.b9t-sub1 {
+    display: flex;
+    gap: 10px;
+}
+
+.b9ts1-img {
+    width: 220px;
+}
+
+.b9ts1-p {
+    padding-top: 30px;
+    font-size: 12px;
+    line-height: 1.6em;
+    color: #000;
+    opacity: 0.5;
+}
+
+.b9t-sub2 {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 30px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+}
+
+.b9t-title {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1em;
+    text-align: center;
+    width: 600px;
+}
+
+.b9t-text {
+    width: 807px;
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 20px;
+    line-height: 1.6em;
+    text-align: center;
+    opacity: 0.5;
+}
+
+.b9-img {
+    width: 404px;
+    margin-top: 100px;
+    z-index: 2;
+}
+
+.b9-grad {
+    background: linear-gradient(270deg, rgb(252, 221, 66) 27.027%, rgb(255, 0, 119) 50%, rgb(158, 0, 161) 100%);
+    filter: blur(100px);
+    opacity: 1;
+    height: 300px;
+    width: 90%;
+    z-index: 3;
+    position: absolute;
+    bottom: -136px;
+}
+
+footer {
+    width: 100%;
+    height: 850px;
+    background-color: #000;
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    overflow: hidden;
+}
+
+.footer-menu {
+    padding: 100px 40px 40px;
+    display: flex;
+    gap: 80px;
+}
+
+.fm-mainColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 400px;
+}
+
+.fmmc-logo {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.6em;
+    color: rgb(255, 255, 255);
+}
+
+.fmmc-sub {
+    font-family: "Instrument Serif", "Instrument Serif Placeholder", serif;
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1em;
+    text-align-last: left;
+    color: rgb(255, 255, 255);
+}
+
+.fmmc-title {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    line-height: 1em;
+    text-align-last: left;
+    color: rgb(255, 255, 255);
+    width: 300px;
+}
+
+.fmmc-text {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 12px;
+    line-height: 1.6em;
+    text-align-last: left;
+    color: rgb(145, 145, 145);
+}
+
+.fmmc-bot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.fmmcb-copyright {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    color: rgb(145, 145, 145);
+}
+
+.fmmcb-name {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 14px;
+    line-height: 1.6em;
+    color: rgb(145, 145, 145);
+}
+
+.fm-navs {
+    display: flex;
+    gap: 30px;
+}
+
+.fmn-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 200px;
+}
+
+.fmnn-title {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+
+.fmnn-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fmnnn-link {
+    text-decoration: none;
+    color: #828282;
+    font-size: 16px;
+}
+
+.fmnnn-link:hover {
+    color: #f2016c;
+}
+
+.f-bigText {
+    font-family: "Satoshi", "Satoshi Placeholder", sans-serif;
+    font-size: 420px;
+    font-weight: 700;
+    letter-spacing: -15.67px;
+    color: rgb(20, 20, 20);
+}
+
+
+
+
+
+/* Добавьте в конец вашего style.css */
+
+/* Плавные переходы */
+* {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Улучшение скролла */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Ленивая загрузка изображений */
+img.lazy {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+img.lazy.loaded {
+    opacity: 1;
+}
+
+/* Анимация появления */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Ховер эффекты для карточек */
+.mb-block,
+.b5ll-littleBox,
+.b8cb-block {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mb-block:hover,
+.b5ll-littleBox:hover,
+.b8cb-block:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Добавьте в style.css */
+.b6c-image img {
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+}
+
+.b6cm-stroke {
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.b6cm-stroke.active {
+    transition: all 0.4s ease-in-out;
+}
+
+.secret-text {
+    transition: opacity 0.4s ease-in-out;
+}
+
+
+
+/* Добавьте в style.css */
+.banner-title>* {
+    will-change: transform, opacity;
+}
+
+.banner-img {
+    will-change: transform, opacity;
+}
+
+.banner-bg {
+    will-change: opacity;
+}
+
+.banner-opacity {
+    will-change: opacity;
+}
+
+/* Убедитесь что у баннера нет начальных трансформаций */
+.banner {
+    overflow: hidden;
+}
+
+/* Добавьте в style.css */
+.b2-title {
+    overflow: hidden;
+}
+
+.b2-btext,
+.b2-ltext {
+    will-change: transform, opacity;
+}
+
+/* Убедитесь что у элементов нет конфликтующих стилей */
+.b2-btext {
+    transform: translateX(0);
+}
+
+.b2-ltext {
+    transform: translateX(0);
+}
